@@ -1,0 +1,21 @@
+# Node modules
+node_modules/
+backend/frontend/node_modules/
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build output
+dist/
+build/
+
+# MongoDB data
+mongodb-data/
+
+# Logs
+logs
+*.log
